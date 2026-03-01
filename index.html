@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <h1 class="text-3xl font-bold text-center text-black-600">
+      Student Practice Form
+    </h1>
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend class="text-lg font-semibold text-gray-700">
+        Personal Information
+      </legend>
+      <form action="" class="space-y-4 bg-white p-4 rounded-lg shadow-sm">
+        <label for="firstName" class="">First Name:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="text"
+          id="firstName"
+          name="firstName"
+          placeholder="Enter your first name"
+        /><br /><br />
+        <label for="lastName">Last Name:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="text"
+          id="lastName"
+          name="lastName"
+          placeholder="Enter your last name"
+        /><br /><br />
+        <label for="dateofbirth">Date of Birth:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="date"
+          id="dateofbirth"
+          name="dateofbirth"
+        /><br /><br />
+        <label for="email">Email:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+        /><br /><br />
+        <label for="phone">Phone:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="phone"
+          id="phone"
+          name="phone"
+          placeholder="Enter your phone number"
+        /><br /><br />
+        <label for="address">Address:</label><br />
+        <textarea
+          class="border border-gray-300 rounded-md p-2 w-full"
+          name="address"
+          id="address"
+          placeholder="Enter your full adress"
+        ></textarea>
+      </form>
+    </fieldset>
+    <br />
+
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend class="text-lg font-semibold text-gray-700">
+        Account Details
+      </legend>
+      <form action="">
+        <label for="username">Username:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="text"
+          name="username"
+          id="username"
+          placeholder="Your username"
+        /><br /><br />
+        <label for="password">Password:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="password"
+          name="password"
+          id="password"
+          placeholder="Enter your password"
+        /><br /><br />
+        <label for="password">Confirm password:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="password"
+          name="confirmPassword"
+          id="confirmPassword"
+          placeholder="confirm your password"
+        /><br /><br />
+
+        <label class="" for="color">Favorite color:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="color"
+          name="black"
+          id="black"
+        /><br /><br />
+        <label for="">Skill Level (1-10):</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="range"
+          min="1"
+          max="10"
+        /><br />
+      </form>
+    </fieldset>
+    <br />
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend class="text-lg font-semibold text-gray-700">Prefrence</legend>
+      <form action="">
+        <label class="" for="gender">Gender:</label><br />
+        <input class="" type="radio" name="gender" id="male" />
+        <label for="male">Male</label><br />
+        <input type="radio" name="gender" id="female" />
+        <label for="female">Female</label><br />
+        <input type="radio" name="gender" id="other" />
+        <label for="other">Other</label><br /><br />
+        <label for="hobbies">Hobbies:</label><br />
+        <input type="checkbox" id="reading" name="reading" />
+        <label for="reading">Reading</label><br />
+        <input type="checkbox" id="sports" name="sports" />
+        <label for="sports">Sports</label><br />
+        <input type="checkbox" id="music" name="music" />
+        <label for="music">Music</label><br />
+        <input type="checkbox" id="travel" name="travel" />
+        <label for="travel">travel</label><br /><br />
+      </form>
+    </fieldset>
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend class="text-lg font-semibold text-gray-700">
+        Highest Qualification
+      </legend>
+      <form action="" class="space-y-4 bg-white p-4 rounded-lg shadow-sm">
+        <label for="">Highest Qualification:</label><br />
+        <select
+          name="qualification"
+          id="qualification"
+          class="border border-gray-300 rounded-md p-2 w-full"
+        >
+          <option class="" value="select" selected>--Select--</option>
+          <option value="fsc">--FSC--</option>
+          <option value="matric">--MATRIC--</option></select
+        ><br /><br />
+        <label class="" for="skill">Known Skill (coma seperated):</label><br />
+        <input
+          type="text"
+          id="skill"
+          name="skill"
+          placeholder="HTML,CSS,Javascript"
+        /><br /><br />
+        <label for="institute">Institute Name:</label><br />
+        <input type="text" id="institute" name="institute" /><br /><br />
+        <label for="">Graduation Year</label><br />
+        <input type="text" id="year" name="year" placeholder="2025" /><br />
+      </form>
+    </fieldset>
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend>Additional Information</legend>
+      <form action="">
+        <label for="">About Yourself:</label><br />
+        <textarea
+          name=""
+          id=""
+          placeholder="write something about yourself..."
+        ></textarea
+        ><br /><br />
+        <label for="file">Upload Resume:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="file"
+          id="file"
+          name="file"
+        />
+        <br /><br />
+        <label for="subscribe">Subscribe to Newsletter:</label><br />
+        <input type="checkbox" id="subscribe" name="subscribe" />
+        <label for="subscribe">Yes, I want to receive updates</label
+        ><br /><br />
+      </form>
+    </fieldset>
+    <br />
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend>Contact Prefrence</legend>
+      <form action="">
+        <label for="">Prefered contact Method:</label><br />
+        <select
+          name="contactMethod"
+          id="contactMethod"
+          class="border border-gray-300 rounded-md p-2 w-full"
+        >
+          <option value="select">..Select..</option>
+          <option value="email">Email</option>
+          <option value="phone">Phone</option>
+          <option value="both">Both</option></select
+        ><br /><br />
+        <label for="contactTime">Best time to Contact:</label><br />
+        <input
+          class="border border-gray-300 rounded-md p-2 w-full"
+          type="time"
+          id="contactTime"
+          name="contactTime"
+        /><br /><br />
+      </form>
+    </fieldset>
+    <br />
+    <fieldset
+      class="border-2 border-gray-300 p-4 rounded-lg bg-gray-50 max-w-md mx-auto mt-6 shadow-md"
+    >
+      <legend>Submit</legend>
+      <form action="">
+        <button
+          class="border border-gray-300 rounded-md p-2 w-full mt-2 bg-gray-200 hover:bg-gray-300"
+          type="submit"
+        >
+          Submit Form
+        </button>
+        <button
+          class="border border-gray-300 rounded-md p-2 w-full mt-2 bg-gray-200 hover:bg-gray-300"
+          type="reset"
+        >
+          Reset Form
+        </button>
+      </form>
+    </fieldset>
+  </body>
+</html>
